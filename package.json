@@ -1,0 +1,12 @@
+{
+  "name": "chromejustify-icon-generator",
+  "version": "1.0.0",
+  "description": "Icon generator for ChromeJustify extension",
+  "scripts": {
+    "generate-icons": "node generate-icons.js"
+  },
+  "devDependencies": {
+    "jimp": "^0.22.10"
+  }
+}
+

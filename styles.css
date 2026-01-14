@@ -1,0 +1,99 @@
+/* ChromeJustify Extension Styles */
+
+/* Justify Mode */
+body.jr-justify-mode p,
+body.jr-justify-mode li,
+body.jr-justify-mode dd,
+body.jr-justify-mode dt,
+body.jr-justify-mode blockquote,
+body.jr-justify-mode div.jr-target,
+body.jr-justify-mode span.jr-target {
+  text-align: justify !important;
+  hyphens: auto !important;
+  text-justify: inter-word !important;
+}
+
+/* Left Align Mode */
+body.jr-left-mode p,
+body.jr-left-mode li,
+body.jr-left-mode dd,
+body.jr-left-mode dt,
+body.jr-left-mode blockquote,
+body.jr-left-mode div.jr-target,
+body.jr-left-mode span.jr-target {
+  text-align: left !important;
+  hyphens: auto !important;
+}
+
+/* Right Align Mode */
+body.jr-right-mode p,
+body.jr-right-mode li,
+body.jr-right-mode dd,
+body.jr-right-mode dt,
+body.jr-right-mode blockquote,
+body.jr-right-mode div.jr-target,
+body.jr-right-mode span.jr-target {
+  text-align: right !important;
+  hyphens: auto !important;
+}
+
+/* Exclusion Rules - Explicitly exclude these elements and their descendants */
+body.jr-justify-mode nav,
+body.jr-justify-mode nav *,
+body.jr-justify-mode header,
+body.jr-justify-mode header *,
+body.jr-justify-mode footer,
+body.jr-justify-mode footer *,
+body.jr-justify-mode code,
+body.jr-justify-mode code *,
+body.jr-justify-mode pre,
+body.jr-justify-mode pre *,
+body.jr-justify-mode .button,
+body.jr-justify-mode .button *,
+body.jr-justify-mode button,
+body.jr-justify-mode button *,
+body.jr-justify-mode input,
+body.jr-justify-mode input *,
+body.jr-justify-mode textarea,
+body.jr-justify-mode textarea *,
+body.jr-left-mode nav,
+body.jr-left-mode nav *,
+body.jr-left-mode header,
+body.jr-left-mode header *,
+body.jr-left-mode footer,
+body.jr-left-mode footer *,
+body.jr-left-mode code,
+body.jr-left-mode code *,
+body.jr-left-mode pre,
+body.jr-left-mode pre *,
+body.jr-left-mode .button,
+body.jr-left-mode .button *,
+body.jr-left-mode button,
+body.jr-left-mode button *,
+body.jr-left-mode input,
+body.jr-left-mode input *,
+body.jr-left-mode textarea,
+body.jr-left-mode textarea *,
+body.jr-right-mode nav,
+body.jr-right-mode nav *,
+body.jr-right-mode header,
+body.jr-right-mode header *,
+body.jr-right-mode footer,
+body.jr-right-mode footer *,
+body.jr-right-mode code,
+body.jr-right-mode code *,
+body.jr-right-mode pre,
+body.jr-right-mode pre *,
+body.jr-right-mode .button,
+body.jr-right-mode .button *,
+body.jr-right-mode button,
+body.jr-right-mode button *,
+body.jr-right-mode input,
+body.jr-right-mode input *,
+body.jr-right-mode textarea,
+body.jr-right-mode textarea * {
+  text-align: inherit !important;
+  hyphens: none !important;
+  text-justify: none !important;
+}
+
